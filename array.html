@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const num = [1,2,3,4,5]
+        const well = num.map( function(n){return n**2 } );
+        console.log(well);
+
+
+        const sruthi = num.filter(n => n == 2)
+        console.log(sruthi);
+
+        const mul = num.reduce((multiply, n)=> multiply * n , 1)
+        console.log(mul);
+
+        function multiply(){
+            let arr = [1,2,3,4,5,6]
+            for (i = 0 ; i< arr.length ;i++){
+            mul = mul *arr[0]
+            }  
+        }
+    </script>
+</body>
+</html>
